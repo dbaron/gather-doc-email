@@ -6,9 +6,9 @@ It decides what to do based on interactive input.  For example, the
 following input and output:
 ```
 W3C Public mailing list: www-style
-Start year: 2013
+Start year: 2020
 Start month: 1
-End year: 2015
+End year: 2028
 End month: 4
 search term (enter to finish): css3-transitions
 search term (enter to finish): css-transitions
